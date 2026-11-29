@@ -3,28 +3,23 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IA%20Generativa-Fundamentos-7c3aed?style=flat-square" alt="IA Generativa">
-  <img src="https://img.shields.io/badge/Python-IA-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python & IA">
-  <img src="https://img.shields.io/badge/Universia-2026-0284c7?style=flat-square" alt="Universia 2026">
-  <img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" alt="Licença MIT">
+  <img src="https://img.shields.io/badge/Python-IA%20%26%20An%C3%A1lise-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-Versionamento-181717?style=for-the-badge&logo=github&logoColor=white" alt="Git e GitHub">
+  <img src="https://img.shields.io/badge/Branch%20Protection-Ativo-16A34A?style=for-the-badge&logo=githubactions&logoColor=white" alt="Branch Protection Ativo">
+  <img src="https://img.shields.io/badge/License-MIT-2563EB?style=for-the-badge" alt="Licença MIT">
 </p>
 
 # Universia Generative AI Fundamentals Bootcamp 2026
 
-> **AI Engineer | Especialista em Governança 4.0 e Qualidade | Engenheiro Químico**  
-> [Mauá, SP](mailto:ornelas.tozato@gmail.com) | [LinkedIn](https://www.linkedin.com/in/rafaeltozato81) | [GitHub](https://github.com/Rafael-TOZATO) | [Portfólio PWA](https://tozato-ai-core.vercel.app) | [Medium](https://medium.com/@ornelas.tozato)
-
-![Branch Protection](https://img.shields.io/badge/branch%20protection-active-success)
-
-## Professional Learning Portfolio
+## 📌 Professional Learning Portfolio
 
 Repository documenting the completion of the Universia Generative AI Fundamentals Bootcamp 2026, including certificates, artificial intelligence studies and professional modules.
 
-## Overview
+## 📖 Overview
 
 This portfolio contains 16 completed certificates covering key topics related to Artificial Intelligence, Generative AI, Prompt Engineering, Data Analysis, Project Management, and Digital Transformation.
 
-## Certifications Completed
+## 🏆 Certifications Completed
 
 - Generative Artificial Intelligence Fundamentals
 - Responsible AI and Prompt Engineering
@@ -38,17 +33,16 @@ This portfolio contains 16 completed certificates covering key topics related to
 - Sustainability and Digital Transformation
 - Additional professional development modules
 
-## Repository Structure
-
 ## 🛠️ Governança e Rastreabilidade
 - **Status do Repositório:** Alinhado com as diretrizes de portfólio técnico e validação de competências.
 - **Trilha Executada:** Consolidação de certificados e projetos práticos em Inteligência Artificial Generativa e transformação digital.
 
-## Autor
+---
 
-**Rafael Ornelas Tozato**
-
-Engenharia Química | Garantia da Qualidade | Governança 4.0
+<p align="center">
+  <b>Rafael Ornelas Tozato</b><br>
+  Engenharia Química | Garantia da Qualidade | Governança 4.0
+</p>
 
 ## 📬 CONTATOS E PERFIS
 
@@ -74,3 +68,4 @@ Engenharia Química | Garantia da Qualidade | Governança 4.0
 
 📬 **CONTACT**
 * **E-mail:**<br>ornelas.tozato@gmail.com
+  
