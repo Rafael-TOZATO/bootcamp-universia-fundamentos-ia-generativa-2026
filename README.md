@@ -1,13 +1,12 @@
 <p align="center">
-  <img src="banner-bootcamp-ia-generativa-universia-2026.jpg" alt="Bootcamp Universia Fundamentos de IA Generativa 2026 Banner" width="100%">
+  <img src="banner-bootcamp-ia-generativa-universia-2026.gif" alt="Bootcamp IA Generativa Universia 2026" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-AI%20Engineer-success?style=for-the-badge&logo=git" alt="Status">
-  <img src="https://img.shields.io/badge/Qualidade-ISO%209001-blue?style=for-the-badge&logo=checkmarx&logoColor=white" alt="ISO 9001">
-  <img src="https://img.shields.io/badge/Governança-Indústria%204.0-orange?style=for-the-badge&logo=databricks&logoColor=white" alt="Indústria 4.0">
-  <img src="https://img.shields.io/badge/Python-%20AI-yellow?style=for-the-badge&logo=python&logoColor=white" alt="Python & IA">
-  <img src="https://img.shields.io/badge/Lean%20Six%20Sigma-Green%20Belt-purple?style=for-the-badge&logo=ercot&logoColor=white" alt="Lean Six Sigma">
+  <img src="https://img.shields.io/badge/IA%20Generativa-Fundamentos-7c3aed?style=flat-square" alt="IA Generativa">
+  <img src="https://img.shields.io/badge/Python-IA-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python & IA">
+  <img src="https://img.shields.io/badge/Universia-2026-0284c7?style=flat-square" alt="Universia 2026">
+  <img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" alt="Licença MIT">
 </p>
 
 # Universia Generative AI Fundamentals Bootcamp 2026
